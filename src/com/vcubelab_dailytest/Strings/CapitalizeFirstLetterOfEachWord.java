@@ -30,7 +30,10 @@ public class CapitalizeFirstLetterOfEachWord {
 			
 
 		}
-		System.out.println(Arrays.toString(result));
+		
+		for(char c:result) {
+			System.out.print(c);
+		}
 		sc.close();
 	}
 
